@@ -1,6 +1,13 @@
 import java.util.Scanner;
 
+/**
+ * Program szyfrujący metogą GADERYPOLUKI
+ */
 public class Szyfrowanie {
+    /**
+     * Główna funkcja uruchomieniowa
+     * @param args - nie używania
+     */
     public static void main(String[] args) {
         String kod = "GADERYPOLUKI";
         String napis = wczytajNapis("Podaj tekst do zaszyfrowania: ");
@@ -10,13 +17,24 @@ public class Szyfrowanie {
         System.out.printf("Zaszyfrowany tekst %s po odszyfrowaniu ma postać %s \n", zaszyfrowany, odszyfrowany);
 }
 
-
+    /**
+     * Metoda wczytująca
+     * @param s instrukcja dla użytkownika
+     * @return wprowadzony przez użytkownika tekst
+     */
     private static String wczytajNapis(String s) {
         System.out.printf("%s", s);
         Scanner scanner = new Scanner(System.in);
         return scanner.nextLine();
         }
+
+    /**
+     * Metoda do szyfrowania metodą GADERYPOLUKI
+     * @param napis szyfrowany napis
+     * @return zaszyfrowany napis
+     */
     private static String szyfruj(String napis) {
+        //kod szyfrujący
         final String KOD = "GADERYPOLUKI";
         napis = napis.toUpperCase(); //PROGRAM
         String zaszyfrowany = "";
